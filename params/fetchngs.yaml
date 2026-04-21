@@ -1,0 +1,2 @@
+# nf-core/fetchngs parameters
+input: "samplesheets/fetchngs_ids.csv"

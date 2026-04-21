@@ -1,0 +1,4 @@
+# nf-core/demo parameters
+# No overrides needed. The -profile test provides built-in test data
+# (small FASTQs for FastQC + seqtk + MultiQC).
+# This file exists so the launch pattern is consistent across all pipelines.

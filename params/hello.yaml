@@ -1,0 +1,4 @@
+# hello pipeline parameters
+# The local hello pipeline runs with defaults. Override greeting on the CLI:
+#   nextflow run ./hello --greeting "Howdy"
+greeting: "Hello"
